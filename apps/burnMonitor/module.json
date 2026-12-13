@@ -46,7 +46,7 @@
       "id": "burns",
       "path": "data/burns.json",
       "schemaId": "ajna-burn-transactions",
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "2.0.0",
       "stability": "public"
     }
   ]

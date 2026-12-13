@@ -10,7 +10,7 @@ export interface BurnTransaction {
   readonly cumulativeBurnedFormatted: string;
   readonly remainingSupplyRaw: string;
   readonly remainingSupplyFormatted: string;
-  readonly etherscanUrl: string;
+  readonly blockscoutUrl: string;
 }
 
 /** The public contents of data/summary.json. */
