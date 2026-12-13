@@ -131,8 +131,16 @@ refresh is not part of CI.
 The [refresh workflow](./.github/workflows/refresh.yml) runs daily at 00:00 UTC
 and can also be started manually. It requires the repository Actions secret
 `BLOCKSCOUT_API_KEY`; when the generated files change, it commits them to the
-workflow's checked-out branch. The workflow needs permission to push to that
-branch. Failed refreshes do not commit a new snapshot.
+workflow's checked-out branch. Failed refreshes do not commit a new snapshot.
+
+To enable publication, create a dedicated GitHub App with repository Contents
+read and write permission, install it only on this repository, and add it as an
+always-bypass actor to the `main` ruleset. Store its app ID in the Actions
+variable `SNAPSHOT_APP_ID` and its private key in the Actions secret
+`SNAPSHOT_APP_PRIVATE_KEY`. Keep the private key secret and rotate it if it is
+exposed. The workflow uses a short-lived installation token and stages only
+`apps/burnMonitor/data`. The bypass applies to the app's repository access, so
+protect the app credentials and review any changes to the workflow.
 
 [Vercel configuration](./vercel.json) publishes the repository's static files
 for `main` and maps the public `/data/` URLs to the burn monitor's data
