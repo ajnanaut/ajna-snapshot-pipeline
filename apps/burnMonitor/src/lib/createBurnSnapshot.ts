@@ -89,7 +89,7 @@ export function createBurnSnapshot(
       cumulativeBurnedFormatted: formatAjnaAmount(cumulativeBurnedRaw),
       remainingSupplyRaw: remainingSupplyRaw.toString(),
       remainingSupplyFormatted: formatAjnaAmount(remainingSupplyRaw),
-      etherscanUrl: `https://etherscan.io/tx/${burn.transactionHash}`,
+      blockscoutUrl: `https://eth.blockscout.com/tx/${burn.transactionHash}`,
     };
   });
 

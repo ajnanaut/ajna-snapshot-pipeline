@@ -105,7 +105,9 @@ in the pull request.
 The burn series begins at Ethereum block `18,078,582`; earlier transfers to the
 zero address are allocation movements outside the 1 billion AJNA launch-supply
 baseline. The pipeline ignores zero-value transfers, orders events by block and
-log index, and groups multiple burn events from the same transaction.
+log index, and groups multiple burn events from the same transaction. Each
+burn record includes a `blockscoutUrl` for the transaction. Version 2 of the
+burn transaction schema replaces the previous `etherscanUrl` field.
 
 Blockscout log responses are fetched by block range. A range that reaches the
 response limit is split and fetched again; a single block at that limit causes
