@@ -133,16 +133,6 @@ and can also be started manually. It requires the repository Actions secret
 `BLOCKSCOUT_API_KEY`; when the generated files change, it commits them to the
 workflow's checked-out branch. Failed refreshes do not commit a new snapshot.
 
-Publication uses a dedicated GitHub App installed on this repository. Its app
-ID is stored in the Actions variable `SNAPSHOT_APP_ID` and its private key in
-the Actions secret `SNAPSHOT_APP_PRIVATE_KEY`. The app has Contents read and
-write permission and is an always-bypass actor for the `main` ruleset. This is
-a one-time repository administrator configuration; contributors do not need
-their own app. The workflow uses a short-lived installation token and stages
-only `apps/burnMonitor/data`. The bypass applies to the app's repository access,
-so protect its credentials and review any changes to the workflow. Rotate the
-private key if it is exposed.
-
 [Vercel configuration](./vercel.json) publishes the repository's static files
 for `main` and maps the public `/data/` URLs to the burn monitor's data
 directory. It does not run a build command. After configuring a Vercel project
