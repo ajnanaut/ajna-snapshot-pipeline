@@ -131,8 +131,7 @@ refresh is not part of CI.
 The [refresh workflow](./.github/workflows/refresh.yml) runs daily at 00:00 UTC
 and can also be started manually. It requires the repository Actions secret
 `BLOCKSCOUT_API_KEY`; when the generated files change, it commits them to the
-workflow's checked-out branch. The workflow needs permission to push to that
-branch. Failed refreshes do not commit a new snapshot.
+workflow's checked-out branch. Failed refreshes do not commit a new snapshot.
 
 [Vercel configuration](./vercel.json) publishes the repository's static files
 for `main` and maps the public `/data/` URLs to the burn monitor's data
