@@ -10,7 +10,7 @@ const exec = promisify(execFile);
 
 describe('snapshot refresh', () => {
   it('preserves existing snapshots if burn events do not match total supply', async () => {
-    const directory = await mkdtemp(join(tmpdir(), 'ajnanaut-sync-test-'));
+    const directory = await mkdtemp(join(tmpdir(), 'ajna-sync-test-'));
     const moduleDirectory = join(directory, 'apps/burnMonitor');
     try {
       await mkdir(moduleDirectory, { recursive: true });

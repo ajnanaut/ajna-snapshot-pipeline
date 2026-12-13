@@ -1,6 +1,6 @@
-# AJNANAUT Snapshot Pipeline
+# AJNA Snapshot Pipeline
 
-AJNANAUT Snapshot Pipeline produces static JSON datasets for applications that
+AJNA Snapshot Pipeline produces static JSON datasets for applications that
 explore the Ajna protocol. Its first module indexes AJNA token burns on Ethereum
 and publishes a transaction history and supply summary. The repository runs
 scheduled jobs; it does not provide a runtime API.
