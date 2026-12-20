@@ -6,7 +6,7 @@
   "description": "AJNA ERC-20 burn history and supply snapshot.",
   "owner": "@ajnanaut",
   "runtime": {
-    "node": ">=20.12.0",
+    "node": ">=24",
     "syncCommand": "npm run sync",
     "verifyCommand": "npm run verify"
   },
@@ -20,7 +20,7 @@
   "publication": {
     "mode": "committed-static-artifacts",
     "directory": "data",
-    "refreshWorkflow": "../../.github/workflows/refresh.yml"
+    "refreshWorkflow": "../../.github/workflows/refresh-burn-monitor.yml"
   },
   "schedule": {
     "cron": "0 0 * * *",

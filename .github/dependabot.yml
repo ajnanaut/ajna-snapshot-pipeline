@@ -5,22 +5,32 @@ updates:
     schedule:
       interval: weekly
     groups:
-      npm-dependencies:
+      npm-updates:
+        applies-to: version-updates
         patterns:
           - '*'
       npm-security:
         applies-to: security-updates
         patterns:
           - '*'
+    ignore:
+      - dependency-name: '@types/node'
+        versions: ['>=25']
+      # Revisit when the project's TypeScript-dependent tooling supports v7.
+      - dependency-name: typescript
+        versions: ['>=7']
+    open-pull-requests-limit: 5
+
   - package-ecosystem: github-actions
     directory: /
     schedule:
       interval: weekly
     groups:
-      github-actions:
+      actions-updates:
+        applies-to: version-updates
         patterns:
           - '*'
-      github-actions-security:
+      actions-security:
         applies-to: security-updates
         patterns:
           - '*'
