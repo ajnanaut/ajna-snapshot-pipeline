@@ -4,29 +4,30 @@
   "version": "0.1.0",
   "type": "module",
   "engines": {
-    "node": ">=20.12.0"
+    "node": ">=24"
   },
   "scripts": {
     "sync:burns": "npm run sync --workspace @ajnanaut/burn-monitor",
-    "verify": "npm run lint && npm run format:check && npm run test && npm run typecheck",
+    "verify": "npm run check",
     "test": "vitest run",
     "typecheck": "tsc --noEmit",
     "lint": "eslint .",
     "format": "prettier --write .",
-    "format:check": "prettier --check ."
+    "format:check": "prettier --check .",
+    "check": "npm run lint && npm run format:check && npm run test && npm run typecheck"
   },
   "devDependencies": {
-    "@eslint/js": "^9.34.0",
-    "@types/node": "^24.3.0",
-    "eslint": "^9.34.0",
-    "eslint-config-prettier": "^10.1.8",
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^22.0.0",
+    "eslint": "^10.0.0",
+    "eslint-config-prettier": "^10.2.0",
     "eslint-plugin-functional": "^10.0.1",
-    "globals": "^16.3.0",
-    "prettier": "^3.6.2",
+    "globals": "^17.15.0",
+    "prettier": "^3.10.2",
     "tsx": "^4.20.5",
     "typescript": "^5.9.2",
-    "typescript-eslint": "^8.40.0",
-    "vitest": "^3.2.4"
+    "typescript-eslint": "^8.75.0",
+    "vitest": "^5.1.2"
   },
   "workspaces": [
     "apps/*"

@@ -30,7 +30,10 @@ apps/<module-id>/
 5. Keep deterministic transformations in `src/lib/` and file/network access
    out of those functions.
 6. Cover the transformation and source parsing with local fixtures.
-7. Expose `sync` and `verify` commands, then add a scoped refresh workflow.
+7. Expose `sync` and `verify` commands. Add an app-specific refresh workflow
+   under `.github/workflows/` with a distinctive name, such as
+   `refresh-<module-id>.yml`. Keep its schedule, credentials, and output paths
+   scoped to that module.
 
 Use the [module contract](./snapshot-module-contract.md) for the portable
 boundaries. Do not copy AJNA's Blockscout details into another module unless
