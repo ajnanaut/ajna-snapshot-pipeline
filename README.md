@@ -21,7 +21,7 @@ request:
    data or consumers.
 3. Add or update tests for behavior that changes. Use local fixtures for
    provider and transformation tests; CI does not need an API key.
-4. Run `npm run verify` and make sure the checks pass before requesting review.
+4. Run `npm run check` and make sure the checks pass before requesting review.
 5. Open a pull request and include the checks you ran. Call out any changes to
    snapshot schemas, deployment configuration, or required secrets.
 
@@ -36,11 +36,11 @@ dependencies from the repository root:
 
 ```bash
 npm ci
-npm run verify
+npm run check
 ```
 
-`npm run verify` runs lint, formatting checks, tests, and TypeScript checks. To
-run an individual check or format files:
+`npm run check` runs lint, formatting checks, tests, and TypeScript checks.
+`npm run verify` is an alias. To run an individual check or format files:
 
 ```bash
 npm run lint
@@ -124,13 +124,13 @@ flow.
 ## CI and deployment
 
 The [CI workflow](./.github/workflows/ci.yml) runs for pull requests, pushes to
-`main`, and manual dispatches. It installs the locked dependencies and checks
-formatting, lint, types, tests, and static deployment files. A live snapshot
+`main`, and manual dispatches. It installs the locked dependencies, runs
+`npm run check`, and validates the static deployment files separately. A live snapshot
 refresh is not part of CI.
 
 The [refresh workflow](./.github/workflows/refresh-burn-monitor.yml) runs daily
-at 00:00 UTC and can also be started manually. Each app has its own distinctively
-named refresh workflow in the root `.github/workflows/` directory. This workflow
+at 00:00 UTC and can also be started manually. Each new app should have its own
+distinctively named refresh workflow in the root `.github/workflows/` directory. This workflow
 requires the repository Actions variable `SNAPSHOT_APP_ID` and secrets
 `SNAPSHOT_APP_PRIVATE_KEY` and `BLOCKSCOUT_API_KEY`; when the generated files
 change, it commits them to the workflow's checked-out branch. Failed refreshes
