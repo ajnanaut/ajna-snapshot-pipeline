@@ -10814,5 +10814,18 @@
     "remainingSupplyRaw": "978501220375631371329597208",
     "remainingSupplyFormatted": "978.5M AJNA",
     "blockscoutUrl": "https://eth.blockscout.com/tx/0x3eef2ff86252944d3d9c3a60414abd83f84aafe9f99f95b3546dc5a195adc830"
+  },
+  {
+    "transactionHash": "0x150396e4ec3b27156f831b7b3d1dff63f3d0fe90d3f62eef9726308bff77799d",
+    "blockNumber": 26738620,
+    "timestamp": 1798579331,
+    "date": "Dec 29, 2026",
+    "amountBurnedRaw": "125072365852362222620",
+    "amountBurnedFormatted": "125.1 AJNA",
+    "cumulativeBurnedRaw": "21498904696734481032625412",
+    "cumulativeBurnedFormatted": "21.5M AJNA",
+    "remainingSupplyRaw": "978501095303265518967374588",
+    "remainingSupplyFormatted": "978.5M AJNA",
+    "blockscoutUrl": "https://eth.blockscout.com/tx/0x150396e4ec3b27156f831b7b3d1dff63f3d0fe90d3f62eef9726308bff77799d"
   }
 ]
