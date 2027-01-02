@@ -10840,5 +10840,57 @@
     "remainingSupplyRaw": "978500024837025113163472830",
     "remainingSupplyFormatted": "978.5M AJNA",
     "blockscoutUrl": "https://eth.blockscout.com/tx/0x35097f9f619a7645da18bb5ef542f401295794cab896e6c9e32b61015addbeff"
+  },
+  {
+    "transactionHash": "0x2a03be17dfbc91ade1de1ccaf3eebcd31d1657b2443fcc73576973c29d534987",
+    "blockNumber": 26755555,
+    "timestamp": 1798784063,
+    "date": "Jan 1, 2027",
+    "amountBurnedRaw": "2334178261875425985283",
+    "amountBurnedFormatted": "2.3K AJNA",
+    "cumulativeBurnedRaw": "21502309341236762262512453",
+    "cumulativeBurnedFormatted": "21.5M AJNA",
+    "remainingSupplyRaw": "978497690658763237737487547",
+    "remainingSupplyFormatted": "978.5M AJNA",
+    "blockscoutUrl": "https://eth.blockscout.com/tx/0x2a03be17dfbc91ade1de1ccaf3eebcd31d1657b2443fcc73576973c29d534987"
+  },
+  {
+    "transactionHash": "0xe8562ea6dd90e29bcdab0d57d97e7f64fc52eeb35c5ff38202a68043cdcec105",
+    "blockNumber": 26758202,
+    "timestamp": 1798816079,
+    "date": "Jan 1, 2027",
+    "amountBurnedRaw": "631724953538225264329",
+    "amountBurnedFormatted": "631.7 AJNA",
+    "cumulativeBurnedRaw": "21502941066190300487776782",
+    "cumulativeBurnedFormatted": "21.5M AJNA",
+    "remainingSupplyRaw": "978497058933809699512223218",
+    "remainingSupplyFormatted": "978.5M AJNA",
+    "blockscoutUrl": "https://eth.blockscout.com/tx/0xe8562ea6dd90e29bcdab0d57d97e7f64fc52eeb35c5ff38202a68043cdcec105"
+  },
+  {
+    "transactionHash": "0xaef6426b9cca3525b81e3cc7b8346407ca746a8d240816c64880d58d5afbaf53",
+    "blockNumber": 26760170,
+    "timestamp": 1798839911,
+    "date": "Jan 1, 2027",
+    "amountBurnedRaw": "1639239090233797249908",
+    "amountBurnedFormatted": "1.6K AJNA",
+    "cumulativeBurnedRaw": "21504580305280534285026690",
+    "cumulativeBurnedFormatted": "21.5M AJNA",
+    "remainingSupplyRaw": "978495419694719465714973310",
+    "remainingSupplyFormatted": "978.5M AJNA",
+    "blockscoutUrl": "https://eth.blockscout.com/tx/0xaef6426b9cca3525b81e3cc7b8346407ca746a8d240816c64880d58d5afbaf53"
+  },
+  {
+    "transactionHash": "0x62cec5f28377140c81f15f452955d510da80c272d097fd66420051d1a6897e41",
+    "blockNumber": 26760295,
+    "timestamp": 1798841435,
+    "date": "Jan 1, 2027",
+    "amountBurnedRaw": "508795750063494019553",
+    "amountBurnedFormatted": "508.8 AJNA",
+    "cumulativeBurnedRaw": "21505089101030597779046243",
+    "cumulativeBurnedFormatted": "21.5M AJNA",
+    "remainingSupplyRaw": "978494910898969402220953757",
+    "remainingSupplyFormatted": "978.5M AJNA",
+    "blockscoutUrl": "https://eth.blockscout.com/tx/0x62cec5f28377140c81f15f452955d510da80c272d097fd66420051d1a6897e41"
   }
 ]
